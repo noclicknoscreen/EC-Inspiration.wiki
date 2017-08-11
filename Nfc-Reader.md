@@ -1,4 +1,3 @@
-# EC-Inspiration-NFCReader
 Arduino sketch
 
 ## Hardware used
