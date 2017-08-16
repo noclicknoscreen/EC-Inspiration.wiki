@@ -9,8 +9,8 @@ All open and free except the medias
 The main goal is 
 Pick an object, including an NFC Tag.
 After picking, the object drives a video mapped on the wall.
-The wall includes 4 different wine cellar, one, and only one is visible, the others are hidden. The cellar hidden change with the different obejct picked.
+The wall includes 4 different wine cellar, one, and only one is visible, the others are hidden. The cellar hidden change with the different object picked.
 
 # Details about Mapping (Millumin and so on)
 Much routing into millumin to phase object / sequence.
-We use a dshboard made with any timelines required, nut one column is the fade in sequence, one column correesponds to fade out sequence.
+We use a dashboard made with any timelines required, one column is the fade in sequence, one column corresponds to fade out sequence.
