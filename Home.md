@@ -7,7 +7,9 @@ Welcome to the EC-Inspiration wiki!
 All open and free except the medias
 
 The main goal is 
-Choose a object (NFC hacked) this one drives video mapping projection
+Pick an object, including an NFC Tag.
+After picking, the object drives a video mapped on the wall.
+The wall includes 4 different wine cellar, one, and only one is visible, the others are hidden. The cellar hidden change with the different obejct picked.
 
 # Details about Mapping (Millumin and so on)
 Much routing into millumin to phase object / sequence.
