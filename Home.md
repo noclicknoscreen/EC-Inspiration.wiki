@@ -2,7 +2,7 @@ Welcome to the EC-Inspiration wiki!
 
 3 parts
 * [Nfc Reader](https://github.com/noclicknoscreen/EC-Inspiration/wiki/NFC-READER)
-* Motor driving (Arduino
+* [Motor driving with Arduino feather Huzzah](https://github.com/noclicknoscreen/EC-Inspiration/wiki/Motor-driver)
 * Mapping (Millumin and so on)
 All open and free except the medias
 
