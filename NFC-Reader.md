@@ -8,7 +8,7 @@ NFC shield V2 from seedstudio - http://wiki.seeed.cc/NFC_Shield_V2.0/
 ## Requirements and dependecies :
 * Arduino IDE 1.8.x
 * Library WifiLink
-* Library ArdOsc
+* Library [Oscuino](https://github.com/CNMAT/OSC) (Lib ArdOsc is not enough because it doesn't read OSC bundles)
 
 To use WifiLink with The arduino Dev Edition :
 * do the firmware update, and follow the threads below
@@ -19,8 +19,13 @@ To use WifiLink with The arduino Dev Edition :
 You can find the OSC Api for millumin here
 https://github.com/anome/millumin-dev-kit/wiki/OSC-documentation
 
-We directly send Millumin embedded commands, which are
+We directly send Millumin commands from the NFC reader, which are :
 
-/millumin/action/launchColumn [index or "name"] 
-/millumin/myElementName/... to target the element named "myElementName"
-/millumin/layer:myLayerName/... to target the layer named "myLayerName"
+_/millumin/action/launchColumn [index or "name"]_
+
+_/millumin/myElementName/... to target the element named "myElementName"_
+
+_/millumin/layer:myLayerName/... to target the layer named "myLayerName"_
+
+
+OSC Commands are embedded into UDP frames
