@@ -15,6 +15,10 @@ To use WifiLink with The arduino Dev Edition :
   * Regular Arduino threads : http://www.arduino.org/learning/tutorials/advanced-guides/how-to-change-the-firmware-on-an-arduino-uno-wifi
   * But, finally this one tutorial was the most useful : https://projetsdiy.fr/esptool-update-firmware-nodemcu-esp8266-osx/#.WXHLPYppzdQ
 
+* NFC Library :
+  * Seeduino : some issues
+  * Arduino PN532 : https://github.com/adafruit/Adafruit-PN532
+
 ## OSC Commands
 You can find the OSC Api for millumin here
 https://github.com/anome/millumin-dev-kit/wiki/OSC-documentation
